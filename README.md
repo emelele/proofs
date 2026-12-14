@@ -12,7 +12,7 @@ Proof drafts and reproducible computational checks. Each result page gives the s
 
 ## How to cite
 
-Use the citation on the result page for a specific finding. For the entire first snapshot, cite [Mathematical Proofs v0.1.0 on Zenodo](https://doi.org/10.5281/zenodo.25184221). Later edits on GitHub are outside that snapshot.
+Citing one result? Follow the citation on its page. Citing the whole collection? Use the DOI for the [release you used](https://github.com/emelele/proofs/releases).
 
 ## Verify the collection
 

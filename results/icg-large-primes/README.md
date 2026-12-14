@@ -27,6 +27,6 @@ The [review](REVIEW.md) distinguishes computations used in the proof from tests 
 
 ## How to cite
 
-For the archived draft, cite “Maximum energy of integral circulant graphs at sufficiently large odd primes,” in *Mathematical Proofs*, v0.1.0 (2026), [Zenodo](https://doi.org/10.5281/zenodo.25184221). This DOI covers the collection. [Archived source](https://github.com/emelele/proofs/blob/v0.1.0/results/icg-large-primes/PROOF.md).
+For the [archived draft](https://github.com/emelele/proofs/blob/v0.1.0/results/icg-large-primes/PROOF.md), cite the [Zenodo snapshot](https://doi.org/10.5281/zenodo.25184221) and name this result. For later edits, link the exact commit you used.
 
-For later edits, link the exact GitHub commit you used. OpenAI Codex developed this draft under human direction. External review and priority remain open.
+OpenAI Codex developed this draft under human direction. External review and priority remain open.
