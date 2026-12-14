@@ -1,5 +1,7 @@
 # Mathematical Proofs
 
+[Mathematical Proofs v0.1.0 on Zenodo · DOI 10.5281/zenodo.25184221](https://doi.org/10.5281/zenodo.25184221)
+
 Proof drafts and the code used to check them. Each entry records what was proved, what was tested and what remains open.
 
 ## [Maximum energy of integral circulant graphs](results/icg-large-primes/PROOF.md)
