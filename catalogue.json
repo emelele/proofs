@@ -58,6 +58,11 @@
     "priority": "unresolved",
     "overview": "results/penney-peaks/README.md",
     "work_doi": null,
-    "credit": "Built together with Astra 6.3"
+    "credit": "Built together with Astra 6.3",
+    "release_snapshot": {
+      "tag": "penney-peaks-v1.0.0",
+      "doi": "10.5281/zenodo.25208554"
+    },
+    "citation": "results/penney-peaks/citation.bib"
   }
 ]

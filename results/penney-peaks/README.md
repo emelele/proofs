@@ -19,6 +19,6 @@ bash checks/penney-peaks/replay.sh --full
 
 The second command adds exhaustive race checks through cap 12 at selected biases and an independent C++ enumeration. At cap 64 the totals come from counting arguments. The programs check those computations and representative races. The proofs of the asymptotic statements require mathematical review.
 
-## Citation
+## How to cite
 
-emelele, *Upward jumps in Penney’s ante — all length caps and sharp asymptotic bounds*, v1.0.0, 2026. Proofs and software developed with OpenAI Codex. [Source](https://github.com/emelele/proofs/tree/83c432ccab1e983a5d4ba656d99430c6fb8326ae).
+emelele, *Upward jumps in Penney’s ante — all length caps and sharp asymptotic bounds*, v1.0.0, 2026. Zenodo software archive. [doi:10.5281/zenodo.25208554](https://doi.org/10.5281/zenodo.25208554) · [Download BibTeX](citation.bib) · [GitHub release](https://github.com/emelele/proofs/releases/tag/penney-peaks-v1.0.0) · [Source](https://github.com/emelele/proofs/tree/83c432ccab1e983a5d4ba656d99430c6fb8326ae).
