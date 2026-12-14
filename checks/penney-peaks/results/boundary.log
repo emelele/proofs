@@ -1,0 +1,5 @@
+All run-count and switch coefficients agree up to length 64.
+8 3 (208, 212, 187)
+9 3 (400, 405, 370)
+10 3 (773, 779, 731)
+10 4 (843, 855, 773)
