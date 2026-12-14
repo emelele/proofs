@@ -1,0 +1,20 @@
+PASS degrees 33..309: 277 certificates, 47644 moments, 65797 weights
+Smallest relative slack at d=34, floor in ppb = 231733
+PASS phase root in (.83311864, .8331188)
+c D m gap -edge -real net (floors in billionths)
+.49 310 5 3482229 -1522428 -1084419 875383
+.486 3000 5 1918634 -22054 -1003731 892850
+.485 25000 16 57525 -398 -37893 19235
+.48492499 100000000 72 1439 -1 -427 1012
+Margins in trillionths, rounded down
+k=1 below -1 9999
+k=2..1152 inside [-1,1] (worst bound at k=52) 9999
+tail squared norm below 1 44554199
+edge rows 50 cuts 45 T 2.6544 K 1.3272
+lower margin before tails, negative q and p tail costs, net (floor billionths)
+231282 -31 -118381 112871
+PASS strict upper bound on limsup 473/1000
+square rows 2713 0 628 1723 2877
+lower margin before tails, negative q p B r tail costs, net (floor billionths)
+2339355 -423 -90826 -33327 -385827 1828955
+PASS strict upper bound on limsup 15/32
