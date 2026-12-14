@@ -25,7 +25,7 @@ The verifier uses integer arithmetic and outward-rounded intervals. It reads fix
 
 A separate floating-point implementation gave a square margin above 0.0018288 with a looser tail estimate. Removing either the squared adjacency or the mean-square inequalities made the supplied certificate fail. The [tests](../../checks/boolean-block-sensitivity/tests/test_faces.py) also enumerate every input and Walsh coefficient in six-bit and eight-bit examples.
 
-The proof and code were developed with AI assistance under human direction. The reviews were internal. The analytic argument, especially the converse in §3 and the passage to the limit in §§4–5A, has no external or formal verification. We make no priority claim.
+**emelele** directed the research. OpenAI Codex developed the proof and code and performed the internal checks. The analytic argument, especially the converse in §3 and the passage to the limit in §§4–5A, has no external or formal verification. We make no priority claim.
 
 ## Reproducing the search
 

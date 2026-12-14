@@ -1,5 +1,7 @@
 # Maximum energy of integral circulant graphs at sufficiently large odd primes
 
+Research directed by [**emelele**](https://github.com/emelele) · [Cite this release](#how-to-cite)
+
 [Spectral graph theory](../../README.md) · 14 December 2026 · Internally checked draft
 
 For a graph on $2\cdot10007^2\cdot10009^2$ vertices, there are **131,071** nonempty choices of gcd divisors. Only **three** attain the maximum energy of **260,772,855,818,956,424**. [Exhaustive enumeration](../../checks/icg-large-primes/graphs.txt) confirms all three.
@@ -27,6 +29,8 @@ The [review](REVIEW.md) distinguishes computations used in the proof from tests 
 
 ## How to cite
 
-For the [archived draft](https://github.com/emelele/proofs/blob/v0.1.0/results/icg-large-primes/PROOF.md), cite the [Zenodo snapshot](https://doi.org/10.5281/zenodo.25184221) and name this result. For later edits, link the exact commit you used.
+**emelele** (research direction). *Maximum energy of integral circulant graphs at sufficiently large odd primes*. v0.1.0, 14 December 2026. Zenodo. [doi:10.5281/zenodo.25184221](https://doi.org/10.5281/zenodo.25184221).
 
-OpenAI Codex developed this draft under human direction. External review and priority remain open.
+[Download BibTeX](citation.bib) · [GitHub release](https://github.com/emelele/proofs/releases/tag/v0.1.0) · [Archived proof](https://github.com/emelele/proofs/blob/v0.1.0/results/icg-large-primes/PROOF.md)
+
+OpenAI Codex developed the proof and code and performed the internal checks. Independent review and priority remain open.

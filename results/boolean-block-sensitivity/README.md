@@ -1,5 +1,7 @@
 # Boolean block sensitivity versus polynomial degree — a 15/32 bound and a gap for three relaxations
 
+Research directed by [**emelele**](https://github.com/emelele) · [Cite this release](#how-to-cite)
+
 [Proof](PROOF.md) · [Prior work and verification](REVIEW.md) · [Certificates and code](../../checks/boolean-block-sensitivity/)
 
 How many disjoint groups of input bits can each flip a Boolean function’s output at the same input? This number, maximized over inputs, is its **block sensitivity**.
@@ -41,8 +43,10 @@ bash checks/boolean-block-sensitivity/replay.sh
 
 The checks run offline with the Python standard library. The analytic argument awaits independent review.
 
-## Citation
+## How to cite
 
-Research draft · 14 December 2026 · Built together with Astra 6.3.
+**emelele** (research direction). *Boolean block sensitivity versus polynomial degree — a 15/32 bound and a gap for three relaxations*. v1.0.0, 14 December 2026. Zenodo. [doi:10.5281/zenodo.25207443](https://doi.org/10.5281/zenodo.25207443).
 
-Cite the paper title and the version or commit you used.
+[Download BibTeX](citation.bib) · [GitHub release](https://github.com/emelele/proofs/releases/tag/boolean-block-sensitivity-v1.0.0) · [Archived proof](https://github.com/emelele/proofs/blob/boolean-block-sensitivity-v1.0.0/results/boolean-block-sensitivity/PROOF.md)
+
+OpenAI Codex developed the proof and code and performed the internal checks. Independent review and priority remain open.

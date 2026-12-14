@@ -1,19 +1,19 @@
 # Mathematical Proofs
 
-Proof drafts and reproducible computational checks. Each result page gives the statement, review status, replay instructions and citation.
+Research directed by [**emelele**](https://github.com/emelele). OpenAI Codex developed the proofs, code and internal checks. Each result page gives the statement, review status, replay instructions and citation.
 
 ## Results
 
-| Result | Scope | Review |
-| --- | --- | --- |
-| [Maximum energy of integral circulant graphs](results/icg-large-primes/) | All maximizing divisor sets for sufficiently large odd primes at fixed exponents | Internally checked draft · priority open |
-| [Boolean block sensitivity versus polynomial degree](results/boolean-block-sensitivity/) | Asymptotic upper bound below 15/32 and a strict gap for three polynomial relaxations | Research draft · arithmetic checked |
+| Result | Scope | Review | Cite this release |
+| --- | --- | --- | --- |
+| [Maximum energy of integral circulant graphs](results/icg-large-primes/) | All maximizing divisor sets for sufficiently large odd primes at fixed exponents | Internally checked draft · priority open | [DOI](https://doi.org/10.5281/zenodo.25184221) · [BibTeX](results/icg-large-primes/citation.bib) |
+| [Boolean block sensitivity versus polynomial degree](results/boolean-block-sensitivity/) | Asymptotic upper bound below 15/32 and a strict gap for three polynomial relaxations | Research draft · arithmetic checked | [DOI](https://doi.org/10.5281/zenodo.25207443) · [BibTeX](results/boolean-block-sensitivity/citation.bib) |
 
 [Machine-readable catalogue](catalogue.json) · [Verification code](checks/)
 
 ## How to cite
 
-Citing one result? Follow the citation on its page. Citing the whole collection? Use the DOI for the [release you used](https://github.com/emelele/proofs/releases).
+Use the version DOI and BibTeX for the result you used. Both archives share a Zenodo project, so the project DOI can point to a different finding. For changes after a release, include the exact Git commit.
 
 ## Verify the collection
 

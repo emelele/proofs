@@ -17,7 +17,9 @@
     "collection_snapshot": {
       "tag": "v0.1.0",
       "doi": "10.5281/zenodo.25184221"
-    }
+    },
+    "research_direction": "emelele",
+    "citation": "results/icg-large-primes/citation.bib"
   },
   {
     "id": "boolean-block-sensitivity",
@@ -33,6 +35,12 @@
     "externally_reviewed": false,
     "priority": "unresolved",
     "overview": "results/boolean-block-sensitivity/README.md",
-    "work_doi": null
+    "work_doi": null,
+    "release_snapshot": {
+      "tag": "boolean-block-sensitivity-v1.0.0",
+      "doi": "10.5281/zenodo.25207443"
+    },
+    "research_direction": "emelele",
+    "citation": "results/boolean-block-sensitivity/citation.bib"
   }
 ]

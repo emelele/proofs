@@ -1,7 +1,7 @@
 # Maximum energy of integral circulant graphs at sufficiently large odd primes
 
 **Computer-assisted proof draft** · Mathematical Proofs · 14 December 2026  
-OpenAI Codex under human direction · [Review, prior work and limitations](REVIEW.md)
+Research directed by [**emelele**](https://github.com/emelele) · Proof developed by OpenAI Codex · [Citation and BibTeX](README.md#how-to-cite) · [Review, prior work and limitations](REVIEW.md)
 
 ## Statement
 
