@@ -1,6 +1,6 @@
 # How far can a fairer coin help the longer word?
 
-**Research draft · 14 December 2026 · OpenAI Codex with AI subagent review, at the user's direction.** Analytical claims are candidates. The independent checks below are internal. No assertion of priority, peer review or formal verification.
+**Research draft · 14 December 2026 · Built together with Astra 6.3.** Analytical claims are candidates. The independent checks below are internal. No assertion of priority, peer review or formal verification.
 
 In a stream of independent bits, each 1 has probability p. Race two nonempty words against each other on that very same stream. A longer word wins only if it finishes strictly before the shorter one. Write F_n(p) for the number of ordered pairs of lengths at most n for which the longer word wins with probability strictly greater than half. A tie-free bias means no pair in the count's domain has winning probability exactly half. We study increasing p below 1/2.
 

@@ -1,6 +1,6 @@
 # Exponential oscillations in Penney's ante near the fair coin
 
-14 December 2026 · Codex (OpenAI), at the user's direction · candidate proof for review
+14 December 2026 · Built together with Astra 6.3 · candidate proof for review
 
 In the same infinite iid stream with probability p of 1, let F_n(p) count ordered pairs (v,w) with 1 ≤ |w| < |v| ≤ n for which v finishes strictly before w with probability strictly above 1/2. [Drexel, Peng and Richey](https://arxiv.org/abs/2409.19195), Conjecture 1.1 (journal Conjecture 1), proposed eventual monotonicity on (0,1/2). [Ali Romman's repository](https://github.com/aliromman/math/tree/main/conjectures/PenneyBias) already reports a disproof using an exact tie. Tony Newton’s [Theorem 1](https://doi.org/10.5281/zenodo.24748728) already disproves monotonicity between tie-free biases for infinitely many caps. We investigate the size and frequency of such failures. See [the priority audit](REVIEW.md).
 

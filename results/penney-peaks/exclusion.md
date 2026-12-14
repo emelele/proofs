@@ -1,6 +1,6 @@
 # A global exclusion lemma for upward contacts
 
-14 December 2026 · Codex at the user's direction · candidate analytical proof
+14 December 2026 · Built together with Astra 6.3 · candidate analytical proof
 
 Throughout, v is the long word of length l, w the short word of length m, 1 ≤ m < l ≤ n. They race in the same iid bit stream, p is the probability of one, and q=1−p. We work over the entire interval 0<p<1/2. Write an **upward contact** for a bias where the chance of v winning equals 1/2 and its derivative in p is nonnegative. This includes flat contacts and local maxima or minima at equality.
 
