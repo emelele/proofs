@@ -11,6 +11,12 @@
     "status": "internally checked draft",
     "formally_verified": false,
     "externally_reviewed": false,
-    "priority": "unresolved"
+    "priority": "unresolved",
+    "overview": "results/icg-large-primes/README.md",
+    "work_doi": null,
+    "collection_snapshot": {
+      "tag": "v0.1.0",
+      "doi": "10.5281/zenodo.25184221"
+    }
   }
 ]
