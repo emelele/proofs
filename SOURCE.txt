@@ -1,0 +1,4 @@
+Boolean block sensitivity versus polynomial degree
+Research draft 1.0.0, 14 December 2026
+Source https://github.com/emelele/proofs/tree/5f9bfb8d3069394cab93d93efd290abf2f881662/results/boolean-block-sensitivity/
+Certificates https://github.com/emelele/proofs/tree/5f9bfb8d3069394cab93d93efd290abf2f881662/checks/boolean-block-sensitivity/
