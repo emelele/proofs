@@ -1,14 +1,12 @@
 # LEMMA · Mathematical proofs
 
-A small collection of mathematical manuscripts, executable checks and notes on prior work.
+Proof drafts and the code used to check them. Each entry records what was proved, what was tested and what remains open.
 
-## Graph theory
+## [Maximum energy of integral circulant graphs](results/icg-large-primes/PROOF.md)
 
-### [Maximum energy of integral circulant graphs at sufficiently large odd primes](results/icg-large-primes/PROOF.md)
+For a graph on $2\cdot10007^2\cdot10009^2$ vertices, there are **131,071** nonempty choices of gcd divisors. Only **three** attain the maximum energy of **260,772,855,818,956,424**. [Exhaustive enumeration](checks/icg-large-primes/graphs.txt) confirms all three.
 
-Which choices of divisors give a graph the largest sum of absolute adjacency eigenvalues? For orders twice an odd number, this draft gives a formula and lists every winning choice when the odd primes exceed an explicit bound. The exponents can have any fixed pattern, even when the primes are close together.
-
-**Worked example.** For order $2\cdot10007^2\cdot10009^2$ the threshold is 6,400. The formula predicts energy **260,772,855,818,956,424** and three winning divisor sets. [Exhaustive enumeration](checks/icg-large-primes/graphs.txt) agrees across all 131,071 nonempty choices.
+Can we find every maximizing set without trying them all? The draft gives a formula for orders $2m$ with $m$ odd. For any fixed pattern of exponents, the odd primes must exceed an explicit bound, but the formula requires no minimum gap between them. In the example above, the bound is 6,400.
 
 [Proof](results/icg-large-primes/PROOF.md) · [Review and prior work](results/icg-large-primes/REVIEW.md) · [Checks](checks/icg-large-primes/) · [Catalogue](catalogue.json)
 
@@ -19,9 +17,9 @@ Which choices of divisors give a graph the largest sum of absolute adjacency eig
 | Formal proof and external review | Pending |
 | Priority | Unresolved, several known special cases |
 
-## Reproduce
+## Run the checks
 
-From this folder run the following command with Bash, Python 3.9 or later, GNU g++ with C++17 and 128-bit integer support, and diff. No network access or Python packages are needed.
+Run from the repository root with Bash, Python 3.9+, GNU g++ with C++17 and 128-bit integer support, and `diff`. The checks run offline using the Python standard library.
 
 ```sh
 bash verify.sh
@@ -33,4 +31,4 @@ The script compiles in a temporary directory, runs the checks and compares their
 
 Use matching folders under `results/` and `checks/`. Include a precise statement, proof, review status, references and replay instructions. Register the entry in `catalogue.json` and link it here.
 
-OpenAI Codex developed the first entry under human direction. The collection layout takes inspiration from [Hazqeel Aryffin’s solved repository](https://github.com/Hazqeel09/solved).
+OpenAI Codex developed the first entry under human direction.
