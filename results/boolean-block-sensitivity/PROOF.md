@@ -2,7 +2,7 @@
 
 Research draft · 14 December 2026 · Built together with Astra 6.3
 
-Research directed by [**emelele**](https://github.com/emelele) · [Citation and BibTeX](README.md#how-to-cite)
+Built together with Astra 6.3 · [Citation and BibTeX](README.md#how-to-cite)
 
 **Abstract.** We prove $\limsup B_d/d^2<15/32$ for the largest block sensitivity $B_d$ of a total Boolean function of real degree at most $d$. For comparison, three relaxations have the same limiting ratio in $(0.484924,0.484925)$. The strongest retains the individual Walsh coefficient lattice, exact Parseval equality, all one-bit answers and bounded Hamming layer means. Its witnesses can agree with parity outside an exponentially small fraction of the cube. We characterize the common threshold by sampling entire functions. The Boolean upper bound uses a local estimate for spectral sensitivity and joint sign distributions on two-dimensional faces. A finite certificate and four interpolation tail bounds give the separation. We also obtain explicit bounds starting at degree 33.
 

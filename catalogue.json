@@ -18,8 +18,8 @@
       "tag": "v0.1.0",
       "doi": "10.5281/zenodo.25184221"
     },
-    "research_direction": "emelele",
-    "citation": "results/icg-large-primes/citation.bib"
+    "citation": "results/icg-large-primes/citation.bib",
+    "credit": "Built together with Astra 6.3"
   },
   {
     "id": "boolean-block-sensitivity",
@@ -40,8 +40,8 @@
       "tag": "boolean-block-sensitivity-v1.0.0",
       "doi": "10.5281/zenodo.25207443"
     },
-    "research_direction": "emelele",
-    "citation": "results/boolean-block-sensitivity/citation.bib"
+    "citation": "results/boolean-block-sensitivity/citation.bib",
+    "credit": "Built together with Astra 6.3"
   },
   {
     "id": "penney-peaks",
@@ -58,6 +58,6 @@
     "priority": "unresolved",
     "overview": "results/penney-peaks/README.md",
     "work_doi": null,
-    "research_direction": "emelele"
+    "credit": "Built together with Astra 6.3"
   }
 ]

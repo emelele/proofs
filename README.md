@@ -1,6 +1,6 @@
 # Mathematical Proofs
 
-Research directed by [**emelele**](https://github.com/emelele). OpenAI Codex developed the proofs, code and internal checks. Each result page gives the statement, review status, replay instructions and citation.
+Built together with Astra 6.3. Each result page gives the statement, review status, replay instructions and citation.
 
 ## Results
 
@@ -8,7 +8,7 @@ Research directed by [**emelele**](https://github.com/emelele). OpenAI Codex dev
 | --- | --- | --- | --- |
 | [Maximum energy of integral circulant graphs](results/icg-large-primes/) | All maximizing divisor sets for sufficiently large odd primes at fixed exponents | Internally checked draft · priority open | [DOI](https://doi.org/10.5281/zenodo.25184221) · [BibTeX](results/icg-large-primes/citation.bib) |
 | [Boolean block sensitivity versus polynomial degree](results/boolean-block-sensitivity/) | Asymptotic upper bound below 15/32 and a strict gap for three polynomial relaxations | Research draft · arithmetic checked | [DOI](https://doi.org/10.5281/zenodo.25207443) · [BibTeX](results/boolean-block-sensitivity/citation.bib) |
-| [Upward jumps in Penney’s ante](results/penney-peaks/) | Every cap from five, cubic peak counts and sharp asymptotic bounds | Internally checked draft · priority open | [Source](https://github.com/emelele/proofs/tree/3a75f57c1460f8206fd456f7a3dd01128f55d5d5) |
+| [Upward jumps in Penney’s ante](results/penney-peaks/) | Every cap from five, cubic peak counts and sharp asymptotic bounds | Internally checked draft · priority open | [Source](https://github.com/emelele/proofs/tree/83c432ccab1e983a5d4ba656d99430c6fb8326ae) |
 
 [Machine-readable catalogue](catalogue.json) · [Verification code](checks/)
 

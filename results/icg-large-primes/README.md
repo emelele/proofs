@@ -1,6 +1,6 @@
 # Maximum energy of integral circulant graphs at sufficiently large odd primes
 
-Research directed by [**emelele**](https://github.com/emelele) · [Cite this release](#how-to-cite)
+Built together with Astra 6.3 · [Cite this release](#how-to-cite)
 
 [Spectral graph theory](../../README.md) · 14 December 2026 · Internally checked draft
 
@@ -29,7 +29,7 @@ The [review](REVIEW.md) distinguishes computations used in the proof from tests 
 
 ## How to cite
 
-**emelele** (research direction). *Maximum energy of integral circulant graphs at sufficiently large odd primes*. v0.1.0, 14 December 2026. Zenodo. [doi:10.5281/zenodo.25184221](https://doi.org/10.5281/zenodo.25184221).
+**emelele**. *Maximum energy of integral circulant graphs at sufficiently large odd primes*. v0.1.0, 14 December 2026. Zenodo. [doi:10.5281/zenodo.25184221](https://doi.org/10.5281/zenodo.25184221).
 
 [Download BibTeX](citation.bib) · [GitHub release](https://github.com/emelele/proofs/releases/tag/v0.1.0) · [Archived proof](https://github.com/emelele/proofs/blob/v0.1.0/results/icg-large-primes/PROOF.md)
 

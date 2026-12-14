@@ -1,6 +1,6 @@
 # The first length cap with a tie-free peak is five
 
-Supplement to [the rise proof](rise.md). Codex, 14 December 2026. Candidate result.
+Supplement to [the rise proof](rise.md). Built together with Astra 6.3, 14 December 2026. Candidate result.
 
 Call a triple of biases a peak if 0<a<b<c<1/2, no race has win probability exactly 1/2 at any of the three biases, and F_n(a)<F_n(b)>F_n(c). The term refers to these strict comparisons and permits a constant plateau around b.
 

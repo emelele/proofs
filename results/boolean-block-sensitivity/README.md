@@ -1,6 +1,6 @@
 # Boolean block sensitivity versus polynomial degree — a 15/32 bound and a gap for three relaxations
 
-Research directed by [**emelele**](https://github.com/emelele) · [Cite this release](#how-to-cite)
+Built together with Astra 6.3 · [Cite this release](#how-to-cite)
 
 [Proof](PROOF.md) · [Prior work and verification](REVIEW.md) · [Certificates and code](../../checks/boolean-block-sensitivity/)
 
@@ -45,7 +45,7 @@ The checks run offline with the Python standard library. The analytic argument a
 
 ## How to cite
 
-**emelele** (research direction). *Boolean block sensitivity versus polynomial degree — a 15/32 bound and a gap for three relaxations*. v1.0.0, 14 December 2026. Zenodo. [doi:10.5281/zenodo.25207443](https://doi.org/10.5281/zenodo.25207443).
+**emelele**. *Boolean block sensitivity versus polynomial degree — a 15/32 bound and a gap for three relaxations*. v1.0.0, 14 December 2026. Zenodo. [doi:10.5281/zenodo.25207443](https://doi.org/10.5281/zenodo.25207443).
 
 [Download BibTeX](citation.bib) · [GitHub release](https://github.com/emelele/proofs/releases/tag/boolean-block-sensitivity-v1.0.0) · [Archived proof](https://github.com/emelele/proofs/blob/boolean-block-sensitivity-v1.0.0/results/boolean-block-sensitivity/PROOF.md)
 

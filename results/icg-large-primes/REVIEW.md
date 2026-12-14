@@ -2,7 +2,7 @@
 
 [Manuscript](PROOF.md) · [Collection](../../README.md) · 14 December 2026
 
-**Internal review only.** **emelele** directed the research. OpenAI Codex developed and audited this proof. A second Codex agent reviewed the main inequality and equality argument. The draft has no Lean formalization or external referee report. Priority remains open.
+**Internal review only.** Built together with Astra 6.3. OpenAI Codex developed and audited this proof. A second Codex agent reviewed the main inequality and equality argument. The draft has no Lean formalization or external referee report. Priority remains open.
 
 ## Computational part of the proof
 
