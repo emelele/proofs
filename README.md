@@ -1,32 +1,24 @@
-# Mathematical Proofs
+# Upward jumps in Penney’s ante — all length caps and sharp asymptotic bounds
 
-Research directed by [**emelele**](https://github.com/emelele). OpenAI Codex developed the proofs, code and internal checks. Each result page gives the statement, review status, replay instructions and citation.
+Can a fairer coin help a longer word win? In each race, two words wait for their first appearance in the same random bit stream. Count the races in which the longer word wins more than half the time. At length cap five, increasing the probability of a 1 from 0.4709 to 0.4710 raises the count from **27 to 28**. At 0.4800 it falls to **24**. No race ties at any of these three biases.
 
-## Results
+[Tony Newton](https://doi.org/10.5281/zenodo.24748728) already proved genuine increases for infinitely many length caps. We extend his specific jump to **every cap from five onward**. We also study how many peaks can occur, how large a single jump or a net rise can be, and how many races must be removed to restore monotonicity.
 
-| Result | Scope | Review | Cite this release |
-| --- | --- | --- | --- |
-| [Maximum energy of integral circulant graphs](results/icg-large-primes/) | All maximizing divisor sets for sufficiently large odd primes at fixed exponents | Internally checked draft · priority open | [DOI](https://doi.org/10.5281/zenodo.25184221) · [BibTeX](results/icg-large-primes/citation.bib) |
-| [Boolean block sensitivity versus polynomial degree](results/boolean-block-sensitivity/) | Asymptotic upper bound below 15/32 and a strict gap for three polynomial relaxations | Research draft · arithmetic checked | [DOI](https://doi.org/10.5281/zenodo.25207443) · [BibTeX](results/boolean-block-sensitivity/citation.bib) |
+**Internally checked research draft, 14 December 2026.** [emelele](https://github.com/emelele) directed the research. OpenAI Codex developed the proofs, software and internal checks with AI subagent review. External review and priority remain open. No formal verification.
 
-[Machine-readable catalogue](catalogue.json) · [Verification code](checks/)
+[Proof map and exact counts](results/penney-peaks/PROOF.md) · [Prior work and limits](results/penney-peaks/REVIEW.md) · [All-cap proof](results/penney-peaks/newton.md)
 
-## How to cite
+## Verification
 
-Use the version DOI and BibTeX for the result you used. Both archives share a Zenodo project, so the project DOI can point to a different finding. For changes after a release, include the exact Git commit.
-
-## Verify the collection
-
-Run from the repository root with Bash, Python 3.10+, GNU g++ with C++17 and 128-bit integer support, and `diff`. The checks run offline using the Python standard library.
+Use Bash, Python 3.11 with SymPy 1.14.0, GNU coreutils and diff. The extended run also uses GNU g++ with C++17 and undefined-behavior trap support. From the archive or repository root, run either command offline.
 
 ```sh
-bash verify.sh
+bash checks/penney-peaks/replay.sh
+bash checks/penney-peaks/replay.sh --full
 ```
 
-The script compiles in a temporary directory, runs the checks and compares their output with the saved transcripts.
+The second command adds exhaustive race checks through cap 12 at selected biases and an independent C++ enumeration. At cap 64 the totals come from counting arguments. The programs check those computations and representative races. The proofs of the asymptotic statements require mathematical review.
 
-## Repository layout
+## Citation
 
-Each entry pairs `results/<id>/` (overview, proof and review) with `checks/<id>/` (code, inputs and expected output). The root verifier runs every entry in the catalogue.
-
-See each result page for credits and prior work.
+emelele (research direction), *Upward jumps in Penney’s ante — all length caps and sharp asymptotic bounds*, v1.0.0, 2026. Proofs and software developed with OpenAI Codex. [Tagged source](https://github.com/emelele/proofs/tree/penney-peaks-v1.0.0).

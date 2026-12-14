@@ -1,9 +1,0 @@
-17263 boxes passed
-8456 strict boxes
-1 3 3 passed
-2 6 9 passed
-3 20 27 passed
-4 168 81 passed
-5 7581 243 passed
-(11, 13, 1, 7, -5) fractions 11 15 4 21 gains 1499053786 1628900278 1596417984 violations 140899332 -35836391532
-(3, 101, 3, 2, 2) fractions 1 15 12 14 gains 133998 1204824 40198 violations 4036404 1892436

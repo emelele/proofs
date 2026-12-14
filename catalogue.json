@@ -1,46 +1,19 @@
 [
   {
-    "id": "icg-large-primes",
-    "subject": "Spectral graph theory",
-    "title": "Maximum energy of integral circulant graphs at sufficiently large odd primes",
+    "id": "penney-peaks",
+    "subject": "Probability and combinatorics on words",
+    "title": "Upward jumps in Penney’s ante — all length caps and sharp asymptotic bounds",
     "date": "2026-12-14",
-    "claim": "Maximum energy and all maximizing gcd sets for 2m with odd m > 1 and every prime factor above the exponent-dependent threshold in the statement.",
-    "proof": "results/icg-large-primes/PROOF.md",
-    "review": "results/icg-large-primes/REVIEW.md",
-    "checks": "checks/icg-large-primes/replay.sh",
+    "claim": "Newton’s jump occurs at every cap from five onward. Cubic peak counts away from zero and sharp asymptotics for single jumps, net rises and monotonicity repair.",
+    "proof": "results/penney-peaks/PROOF.md",
+    "review": "results/penney-peaks/REVIEW.md",
+    "checks": "checks/penney-peaks/replay.sh",
     "status": "internally checked draft",
     "formally_verified": false,
     "externally_reviewed": false,
     "priority": "unresolved",
-    "overview": "results/icg-large-primes/README.md",
+    "overview": "results/penney-peaks/README.md",
     "work_doi": null,
-    "collection_snapshot": {
-      "tag": "v0.1.0",
-      "doi": "10.5281/zenodo.25184221"
-    },
-    "research_direction": "emelele",
-    "citation": "results/icg-large-primes/citation.bib"
-  },
-  {
-    "id": "boolean-block-sensitivity",
-    "subject": "Boolean function analysis and approximation theory",
-    "title": "Boolean block sensitivity versus polynomial degree — a 15/32 bound and a gap for three relaxations",
-    "date": "2026-12-14",
-    "claim": "The limsup of maximum Boolean block sensitivity divided by degree squared is below 0.46875. The three stated polynomial relaxations have a common limiting ratio between 0.484924 and 0.484925.",
-    "proof": "results/boolean-block-sensitivity/PROOF.md",
-    "review": "results/boolean-block-sensitivity/REVIEW.md",
-    "checks": "checks/boolean-block-sensitivity/replay.sh",
-    "status": "internally checked draft",
-    "formally_verified": false,
-    "externally_reviewed": false,
-    "priority": "unresolved",
-    "overview": "results/boolean-block-sensitivity/README.md",
-    "work_doi": null,
-    "release_snapshot": {
-      "tag": "boolean-block-sensitivity-v1.0.0",
-      "doi": "10.5281/zenodo.25207443"
-    },
-    "research_direction": "emelele",
-    "citation": "results/boolean-block-sensitivity/citation.bib"
+    "research_direction": "emelele"
   }
 ]
