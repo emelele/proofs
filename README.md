@@ -1,4 +1,4 @@
-# LEMMA · Mathematical proofs
+# Mathematical Proofs
 
 Proof drafts and the code used to check them. Each entry records what was proved, what was tested and what remains open.
 
