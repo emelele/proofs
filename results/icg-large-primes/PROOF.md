@@ -7,7 +7,7 @@ OpenAI Codex under human direction · [Review, prior work and limitations](REVIE
 
 Let $n=2m$ with $m=\prod_{i=1}^k p_i^{b_i}$ odd, $k\ge1$, distinct primes $p_i$ and positive integers $b_i$. On the residues modulo $n$, join two vertices if the gcd of their difference with $n$ belongs to a chosen nonempty set of proper divisors. The graph's energy is the sum of absolute adjacency eigenvalues.
 
-Put $p=\min_i p_i$, $N=\prod_i(2b_i+1)$ and $L=\operatorname{lcm}(b_1,\ldots,b_k)$. Assume
+Put $p=\min_i p_i$ and $N=\prod_i(2b_i+1)$. Let $L$ be the least common multiple of the exponents $b_1,\ldots,b_k$. Assume
 
 $$p>32k^2NL.$$
 
