@@ -1,0 +1,16 @@
+[
+  {
+    "id": "icg-large-primes",
+    "subject": "Spectral graph theory",
+    "title": "Maximum energy of integral circulant graphs at sufficiently large odd primes",
+    "date": "2026-12-14",
+    "claim": "Maximum energy and all maximizing gcd sets for 2m with odd m > 1 and every prime factor above the exponent-dependent threshold in the statement.",
+    "proof": "results/icg-large-primes/PROOF.md",
+    "review": "results/icg-large-primes/REVIEW.md",
+    "checks": "checks/icg-large-primes/replay.sh",
+    "status": "internally checked draft",
+    "formally_verified": false,
+    "externally_reviewed": false,
+    "priority": "unresolved"
+  }
+]
